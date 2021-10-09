@@ -41,6 +41,10 @@ Abrir a pasta do projeto com o Visual Studio Code
 
 Abrir o terminal "Menu > Terminal > Novo Terminal" 
 
+No terminal inserir o comando "npm install cypress" 
+
+Aguardar a instalação
+
 No terminal inserir o comando "npx cypress open" 
 
 Com o cypress aberto selecionar o teste a ser executado e analisar o resultado
